@@ -9,9 +9,6 @@
         "gstatic.cn",
         "ipapi.co",
         "wttr.in"
-      ],
-      "ip_cidr": [
-        "117.55.227.152/32"
       ]
     }
   ]
