@@ -182,6 +182,7 @@
       {
         "rule_set": [
           "ai",
+          "duolingo",
           "github",
           "google",
           "x"
@@ -226,6 +227,11 @@
         "type": "remote",
         "tag": "direct",
         "url": "https://raw.githubusercontent.com/yahngming/rules/master/direct.json"
+      },
+      {
+        "type": "remote",
+        "tag": "duolingo",
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-duolingo.srs"
       },
       {
         "type": "remote",
