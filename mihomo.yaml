@@ -103,6 +103,12 @@ rule-providers:
     interval: 86400
     behavior: classical
     format: text
+  duolingo:
+    type: http
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/duolingo.mrs
+    interval: 86400
+    behavior: domain
+    format: mrs
   force:
     type: http
     url: https://raw.githubusercontent.com/yahngming/rules/master/force.list
@@ -168,6 +174,7 @@ rules:
   - RULE-SET,steam,GAME
   - RULE-SET,stream,STREAM
   - RULE-SET,ai,US
+  - RULE-SET,duolingo,US
   - RULE-SET,github,US
   - RULE-SET,google,US
   - RULE-SET,x,US
