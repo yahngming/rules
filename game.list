@@ -1,4 +1,4 @@
-#redmoonadvanced
+#redmoon
 DOMAIN-SUFFIX,rmadvanced.com
 
 #blizzard
@@ -58,6 +58,7 @@ IP-CIDR,66.40.188.0/23,no-resolve
 IP-CIDR,66.40.190.0/24,no-resolve
 IP-CIDR,66.40.191.0/24,no-resolve
 
-#turtlewow
+#wow
 IP-CIDR,178.249.208.0/24,no-resolve
+IP-CIDR,185.246.188.0/24,no-resolve
 IP-CIDR,95.173.197.0/24,no-resolve
