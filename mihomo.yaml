@@ -46,12 +46,17 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-  - name: GAME
+  - name: DOWNLOAD
     type: select
     proxies:
       - DEFAULT
       - DIRECT
-  - name: STREAM
+  - name: EMBY
+    type: select
+    proxies:
+      - DEFAULT
+      - DIRECT
+  - name: GAME
     type: select
     proxies:
       - DEFAULT
@@ -103,12 +108,24 @@ rule-providers:
     interval: 86400
     behavior: classical
     format: text
+  download:
+    type: http
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-game-platforms-download.mrs
+    interval: 86400
+    behavior: domain
+    format: mrs
   duolingo:
     type: http
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/duolingo.mrs
     interval: 86400
     behavior: domain
     format: mrs
+  emby:
+    type: http
+    url: https://raw.githubusercontent.com/yahngming/rules/master/emby.list
+    interval: 86400
+    behavior: classical
+    format: text
   game:
     type: http
     url: https://raw.githubusercontent.com/yahngming/rules/master/game.list
@@ -145,12 +162,6 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
-  stream:
-    type: http
-    url: https://raw.githubusercontent.com/yahngming/rules/master/stream.list
-    interval: 86400
-    behavior: classical
-    format: text
   white:
     type: http
     url: https://raw.githubusercontent.com/yahngming/rules/master/white.list
@@ -169,11 +180,12 @@ rules:
   - RULE-SET,white,WHITE
   - RULE-SET,ads,REJECT
   - RULE-SET,reject,REJECT
+  - RULE-SET,download,DOWNLOAD
+  - RULE-SET,emby,EMBY
   - RULE-SET,blizzard,GAME
   - RULE-SET,duolingo,GAME
   - RULE-SET,game,GAME
   - RULE-SET,steam,GAME
-  - RULE-SET,stream,STREAM
   - RULE-SET,ai,US
   - RULE-SET,github,US
   - RULE-SET,google,US
