@@ -46,7 +46,7 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-  - name: FORCE
+  - name: BLOCKED
     type: select
     proxies:
       - DEFAULT
@@ -85,6 +85,12 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
+  blocked:
+    type: http
+    url: https://raw.githubusercontent.com/yahngming/rules/master/blocked.list
+    interval: 86400
+    behavior: classical
+    format: text
   cn:
     type: http
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs
@@ -109,12 +115,6 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
-  force:
-    type: http
-    url: https://raw.githubusercontent.com/yahngming/rules/master/force.list
-    interval: 86400
-    behavior: classical
-    format: text
   game:
     type: http
     url: https://raw.githubusercontent.com/yahngming/rules/master/game.list
@@ -166,7 +166,7 @@ rule-providers:
 rules:
   - RULE-SET,privateip,DIRECT,no-resolve
   - RULE-SET,direct,DIRECT
-  - RULE-SET,force,FORCE
+  - RULE-SET,blocked,BLOCKED
   - RULE-SET,ads,REJECT
   - RULE-SET,reject,REJECT
   - RULE-SET,blizzard,GAME
