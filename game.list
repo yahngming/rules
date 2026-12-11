@@ -1,7 +1,7 @@
 #redmoon
 DOMAIN-SUFFIX,rmadvanced.com
 
-#blizzard
+#overwatch
 IP-CIDR,103.198.32.0/24,no-resolve
 IP-CIDR,103.198.33.0/24,no-resolve
 IP-CIDR,103.4.114.0/24,no-resolve
