@@ -7,8 +7,9 @@ let proxies = config.proxies.filter(p => p.type && p.type !== 'select');
 
 config['proxy-groups'] = (config['proxy-groups'] || []).map(group => {
 	if (['DEFAULT'].includes(group.name)) {group.proxies.push(...getNames(proxies));}
+	if (['DOWNLOAD'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建|实验|日用|0\./i));}
+	if (['EMBY'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建|实验|日用|0\./i));}
 	if (['GAME'].includes(group.name)) {group.proxies.push(...getNames(proxies));}
-	if (['STREAM'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建|实验|日用|0\./i));}
 	if (['US'].includes(group.name)) {group.proxies.push(...getNames(proxies, /🇺🇸/i));}
 	if (['WHITE'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建/i));}
 	return group;
