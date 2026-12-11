@@ -90,7 +90,15 @@
     },
     {
       "type": "selector",
-      "tag": "force",
+      "tag": "download",
+      "outbounds": [
+        "default",
+        "direct"
+      ]
+    },
+    {
+      "type": "selector",
+      "tag": "emby",
       "outbounds": [
         "default",
         "direct"
@@ -106,7 +114,7 @@
     },
     {
       "type": "selector",
-      "tag": "stream",
+      "tag": "us",
       "outbounds": [
         "default",
         "direct"
@@ -114,7 +122,7 @@
     },
     {
       "type": "selector",
-      "tag": "us",
+      "tag": "white",
       "outbounds": [
         "default",
         "direct"
@@ -154,9 +162,9 @@
       },
       {
         "rule_set": [
-          "force"
+          "white"
         ],
-        "outbound": "force"
+        "outbound": "white"
       },
       {
         "rule_set": [
@@ -167,18 +175,24 @@
       },
       {
         "rule_set": [
+          "download"
+        ],
+        "outbound": "download"
+      },
+      {
+        "rule_set": [
+          "emby"
+        ],
+        "outbound": "emby"
+      },
+      {
+        "rule_set": [
           "blizzard",
           "duolingo",
           "game",
           "steam"
         ],
         "outbound": "game"
-      },
-      {
-        "rule_set": [
-          "stream"
-        ],
-        "outbound": "stream"
       },
       {
         "rule_set": [
@@ -235,8 +249,8 @@
       },
       {
         "type": "remote",
-        "tag": "force",
-        "url": "https://raw.githubusercontent.com/yahngming/rules/master/force.json"
+        "tag": "emby",
+        "url": "https://raw.githubusercontent.com/yahngming/rules/master/emby.json"
       },
       {
         "type": "remote",
@@ -265,8 +279,8 @@
       },
       {
         "type": "remote",
-        "tag": "stream",
-        "url": "https://raw.githubusercontent.com/yahngming/rules/master/stream.json"
+        "tag": "white",
+        "url": "https://raw.githubusercontent.com/yahngming/rules/master/white.json"
       },
       {
         "type": "remote",
