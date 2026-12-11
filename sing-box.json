@@ -244,6 +244,11 @@
       },
       {
         "type": "remote",
+        "tag": "download",
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-game-platforms-download.srs"
+      },
+      {
+        "type": "remote",
         "tag": "duolingo",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-duolingo.srs"
       },
