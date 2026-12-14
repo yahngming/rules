@@ -199,6 +199,7 @@
           "ai",
           "github",
           "google",
+          "us",
           "x"
         ],
         "outbound": "us"
@@ -281,6 +282,11 @@
         "type": "remote",
         "tag": "steam",
         "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-steam.srs"
+      },
+      {
+        "type": "remote",
+        "tag": "us",
+        "url": "https://raw.githubusercontent.com/yahngming/rules/master/us.json"
       },
       {
         "type": "remote",
