@@ -162,6 +162,12 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
+  us:
+    type: http
+    url: https://raw.githubusercontent.com/yahngming/rules/master/us.list
+    interval: 86400
+    behavior: classical
+    format: text
   white:
     type: http
     url: https://raw.githubusercontent.com/yahngming/rules/master/white.list
@@ -189,6 +195,7 @@ rules:
   - RULE-SET,ai,US
   - RULE-SET,github,US
   - RULE-SET,google,US
+  - RULE-SET,us,US
   - RULE-SET,x,US
   - RULE-SET,cn,DIRECT
   - RULE-SET,cnip,DIRECT,no-resolve
