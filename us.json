@@ -3,13 +3,16 @@
   "rules": [
     {
       "domain_keyword": [
-        "pandora"
+        "pandora",
+        "tubi"
       ],
       "domain_suffix": [
-        "gstatic.cn",
-        "ipapi.co",
-        "sntp.me",
-        "wttr.in"
+        "fandango.com",
+        "mgo.com",
+        "mgo-images.com",
+        "ravm.tv",
+        "roku.com",
+        "rokutime.com"
       ]
     }
   ]
