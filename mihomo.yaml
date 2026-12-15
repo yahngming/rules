@@ -72,9 +72,9 @@ proxy-groups:
       - DEFAULT
       - DIRECT
 rule-providers:
-  ads:
+  ad:
     type: http
-    url: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.mrs
+    url: https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs
     interval: 86400
     behavior: domain
     format: mrs
@@ -184,7 +184,7 @@ rules:
   - RULE-SET,privateip,DIRECT,no-resolve
   - RULE-SET,direct,DIRECT
   - RULE-SET,white,WHITE
-  - RULE-SET,ads,REJECT
+  - RULE-SET,ad,REJECT
   - RULE-SET,reject,REJECT
   - RULE-SET,download,DOWNLOAD
   - RULE-SET,emby,EMBY
