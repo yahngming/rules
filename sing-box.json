@@ -168,7 +168,7 @@
       },
       {
         "rule_set": [
-          "ads",
+          "ad",
           "reject"
         ],
         "action": "reject"
@@ -215,8 +215,8 @@
     "rule_set": [
       {
         "type": "remote",
-        "tag": "ads",
-        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksingbox.srs"
+        "tag": "ad",
+        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblocksingbox.srs"
       },
       {
         "type": "remote",
