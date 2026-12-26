@@ -90,15 +90,7 @@
     },
     {
       "type": "selector",
-      "tag": "download",
-      "outbounds": [
-        "default",
-        "direct"
-      ]
-    },
-    {
-      "type": "selector",
-      "tag": "emby",
+      "tag": "eco",
       "outbounds": [
         "default",
         "direct"
@@ -175,15 +167,10 @@
       },
       {
         "rule_set": [
-          "download"
+          "download",
+          "eco"
         ],
-        "outbound": "download"
-      },
-      {
-        "rule_set": [
-          "emby"
-        ],
-        "outbound": "emby"
+        "outbound": "eco"
       },
       {
         "rule_set": [
@@ -255,8 +242,8 @@
       },
       {
         "type": "remote",
-        "tag": "emby",
-        "url": "https://raw.githubusercontent.com/yahngming/rules/master/emby.json"
+        "tag": "eco",
+        "url": "https://raw.githubusercontent.com/yahngming/rules/master/eco.json"
       },
       {
         "type": "remote",
