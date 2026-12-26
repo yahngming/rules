@@ -7,6 +7,12 @@ function getTags(proxies, regex) {
 let config = JSON.parse($files[0]);
 let proxies = await produceArtifact({ name, type, platform: "sing-box", produceType: "internal" });
 
+for (const p of proxies) {
+	if ((p?.type === 'trojan' || p?.type === 'vless') && p.tls && typeof p.tls === 'object') {
+		delete p.tls.certificate_sha256;
+	}
+}
+
 config.outbounds.push(...proxies);
 config.outbounds.map(i => {
 	if (['default'].includes(i.tag)) {i.outbounds.push(...getTags(proxies));}
