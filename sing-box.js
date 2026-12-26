@@ -17,8 +17,7 @@ for (const p of proxies) {
 config.outbounds.push(...proxies);
 config.outbounds.map(i => {
 	if (['default'].includes(i.tag)) {i.outbounds.push(...getTags(proxies));}
-	if (['download'].includes(i.tag)) {i.outbounds.push(...getTags(proxies, /自建|实验|日用|0\./i));}
-	if (['emby'].includes(i.tag)) {i.outbounds.push(...getTags(proxies, /自建|实验|日用|0\./i));}
+	if (['eco'].includes(i.tag)) {i.outbounds.push(...getTags(proxies, /自建|实验|日用|0\./i));}
 	if (['game'].includes(i.tag)) {i.outbounds.push(...getTags(proxies));}
 	if (['us'].includes(i.tag)) {i.outbounds.push(...getTags(proxies, /🇺🇸/i));}
 	if (['white'].includes(i.tag)) {i.outbounds.push(...getTags(proxies, /自建/i));}
