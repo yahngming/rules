@@ -46,12 +46,7 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-  - name: DOWNLOAD
-    type: select
-    proxies:
-      - DEFAULT
-      - DIRECT
-  - name: EMBY
+  - name: ECO
     type: select
     proxies:
       - DEFAULT
@@ -120,9 +115,9 @@ rule-providers:
     interval: 86400
     behavior: domain
     format: mrs
-  emby:
+  eco:
     type: http
-    url: https://raw.githubusercontent.com/yahngming/rules/master/emby.list
+    url: https://raw.githubusercontent.com/yahngming/rules/master/eco.list
     interval: 86400
     behavior: classical
     format: text
@@ -186,8 +181,8 @@ rules:
   - RULE-SET,white,WHITE
   - RULE-SET,ad,REJECT
   - RULE-SET,reject,REJECT
-  - RULE-SET,download,DOWNLOAD
-  - RULE-SET,emby,EMBY
+  - RULE-SET,download,ECO
+  - RULE-SET,eco,ECO
   - RULE-SET,blizzard,GAME
   - RULE-SET,duolingo,GAME
   - RULE-SET,game,GAME
