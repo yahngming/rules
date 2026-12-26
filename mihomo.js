@@ -3,9 +3,16 @@ function getNames(proxies, regex) {
 }
 
 let config = ProxyUtils.yaml.safeLoad($content ?? (typeof $files !== 'undefined' ? $files[0] : ""));
-let proxies = config.proxies.filter(p => p.type && p.type !== 'select');
+let proxies = (config.proxies || []).filter(p => p.type && p.type !== 'select');
+
+for (const p of proxies) {
+	if (p?.type === 'trojan') {
+		delete p.fingerprint;
+	}
+}
 
 config['proxy-groups'] = (config['proxy-groups'] || []).map(group => {
+	group.proxies = group.proxies || [];
 	if (['DEFAULT'].includes(group.name)) {group.proxies.push(...getNames(proxies));}
 	if (['DOWNLOAD'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建|实验|日用|0\./i));}
 	if (['EMBY'].includes(group.name)) {group.proxies.push(...getNames(proxies, /自建|实验|日用|0\./i));}
