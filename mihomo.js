@@ -6,7 +6,7 @@ let config = ProxyUtils.yaml.safeLoad($content ?? (typeof $files !== 'undefined'
 let proxies = (config.proxies || []).filter(p => p.type && p.type !== 'select');
 
 for (const p of proxies) {
-	if (p?.type === 'trojan') {
+	if (p?.type === 'trojan' || p?.type === 'vless') {
 		delete p.fingerprint;
 	}
 }
